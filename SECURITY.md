@@ -2,8 +2,8 @@
 
 ## Reporting a vulnerability
 
-Use GitHub's private vulnerability reporting on this repository
-(**Security** tab, **Report a vulnerability**). Include the version
+Use GitHub's [private vulnerability reporting](https://github.com/ChiefGyk3D/mother-ticker/security/advisories/new)
+on this repository (**Security** tab, **Report a vulnerability**). Include the version
 (`mother-ticker --version`), the site mode, what you observed and how to
 reproduce it. You will get an acknowledgement within a week and a fix or a
 stated decision within 90 days, sooner for anything that affects served time
